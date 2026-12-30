@@ -19,6 +19,11 @@ public partial class RailNode : Node2D
 	[Export]
 	public Node[] ExportInfluencers = null;
 
+	/// <summary>
+	/// Internal field for attached influencers that modify this rail
+	/// </summary>
+	/// <typeparam name="IINfluencer">influencer interface</typeparam>
+	/// <returns></returns>
 	public List<IINfluencer> Influencers = new List<IINfluencer>();
 
 	public List<IINfluencer> OnwInfs = new List<IINfluencer>();
