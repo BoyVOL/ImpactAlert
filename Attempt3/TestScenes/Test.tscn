@@ -10,7 +10,7 @@ script = ExtResource("1_pyfct")
 [node name="RailNode2" parent="." unique_id=773211530 node_paths=PackedStringArray("ExportInfluencers") instance=ExtResource("3_ybwpf")]
 position = Vector2(793, 249)
 RailColor = Color(0, 0.745098, 0.215686, 1)
-ExportInfluencers = [NodePath("../GravTester/GravTester"), NodePath("../GravTester2/GravTester")]
+ExportInfluencers = [null, null]
 FirstPointSpeed = Vector2(20, 20)
 FirstPointAccel = Vector2(-30, 0)
 FirstPointRotAccel = 1.0
@@ -18,18 +18,18 @@ FirstPointRotAccel = 1.0
 [node name="RailNode3" parent="." unique_id=197992844 node_paths=PackedStringArray("ExportInfluencers") instance=ExtResource("3_ybwpf")]
 position = Vector2(371, 326)
 RailColor = Color(1, 0, 0, 1)
-ExportInfluencers = [NodePath("../GravTester/GravTester"), NodePath("../GravTester2/GravTester")]
+ExportInfluencers = [null, null]
 FirstPointSpeed = Vector2(0, -20)
 FirstPointRotSpeed = 2.0
 
 [node name="GravTester2" parent="." unique_id=567910990 node_paths=PackedStringArray("ExportInfluencers") instance=ExtResource("3_gx05y")]
 position = Vector2(523, 281)
 RailColor = Color(0.517647, 0, 1, 0.976471)
-ExportInfluencers = [NodePath("../GravTester/GravTester")]
+ExportInfluencers = [null]
 FirstPointSpeed = Vector2(-30, 0)
 
 [node name="GravTester" parent="." unique_id=1105610231 node_paths=PackedStringArray("ExportInfluencers") instance=ExtResource("3_gx05y")]
 position = Vector2(521, 424)
 RailColor = Color(0, 0, 0.972549, 0.976471)
-ExportInfluencers = [NodePath("../GravTester2/GravTester")]
+ExportInfluencers = [null]
 FirstPointSpeed = Vector2(30, 0)
