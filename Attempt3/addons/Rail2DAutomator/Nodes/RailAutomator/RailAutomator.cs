@@ -3,6 +3,8 @@ using System;
 using System.Collections.Generic;
 using PhysRails2D;
 
+
+[GlobalClass]
 public partial class RailAutomator : Node
 {
 
