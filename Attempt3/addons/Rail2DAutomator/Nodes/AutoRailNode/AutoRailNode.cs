@@ -3,6 +3,10 @@ using System;
 using PhysRails2D;
 using System.Linq;
 
+[GlobalClass]
+/// <summary>
+/// Rail node that auto-links to automator
+/// </summary> 
 public partial class AutoRailNode : RailNode
 {
     RailAutomator Automator;

@@ -6,6 +6,7 @@ using System.Linq;
 
 namespace PhysRails2D;
 
+[GlobalClass]
 public partial class RailNode : Node2D
 {
 
