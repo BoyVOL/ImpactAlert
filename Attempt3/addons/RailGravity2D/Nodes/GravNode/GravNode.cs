@@ -29,6 +29,12 @@ public partial class GravNode : Node, IINfluencer
         Point.Acceleration += GetGravAccel(Point.Position, Rail.Items[Rail.Items.GetBeforeTime(Point.time)].Position);
     }
 
+    /// <summary>
+    /// If your own node - dont apply
+    /// </summary>
+    /// <param name="Node"></param>
+    /// <param name="step"></param>
+    /// <returns></returns>
     public bool CanBeApplied(RailNode Node, double step)
     {
         return Node != Rail;
