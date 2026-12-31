@@ -31,8 +31,8 @@ public partial class GravTester : Node2D, IINfluencer
         point.Acceleration += GetGravAccel(point.Position);
     }
 
-    public RailNode GetOwnRail()
+    public bool CanBeApplied(RailNode Node, double step)
     {
-        return Rail;
+        return Node != Rail;
     }
 }

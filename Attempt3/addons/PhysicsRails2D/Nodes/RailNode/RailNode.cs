@@ -85,7 +85,7 @@ public partial class RailNode : Node2D
 	{
 		foreach (IINfluencer item in Influencers)
 		{
-			if(item.GetOwnRail() != this) item.Modify(point, step);
+			if(item.CanBeApplied(this, step)) item.Modify(point, step);
 		}
 	}
 
@@ -171,6 +171,10 @@ public interface IINfluencer
 	/// <param name="time">what's time step of this modification</param>
 	public void Modify(RailPoint railPoint, double time);
 
-
-	public RailNode GetOwnRail();
+	/// <summary>
+	/// Method for checking if specific rail node is eligible to be modified by this Influencer
+	/// </summary>
+	/// <param name="time"></param>
+	/// <returns></returns>
+	public bool CanBeApplied(RailNode Node, double time);
 }

@@ -29,8 +29,8 @@ public partial class GravNode : Node, IINfluencer
         Point.Acceleration += GetGravAccel(Point.Position, Rail.Items[Rail.Items.GetBeforeTime(Point.time)].Position);
     }
 
-    public RailNode GetOwnRail()
+    public bool CanBeApplied(RailNode Node, double step)
     {
-        return Rail;
+        return Node != Rail;
     }
 }
